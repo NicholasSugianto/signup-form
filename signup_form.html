@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>會員註冊表單</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <form id="signupForm" novalidate>
+    <label>姓名：
+      <input type="text" id="name" required aria-describedby="nameError">
+    </label>
+    <p id="nameError" class="error"></p>
+
+    <label>Email：
+      <input type="email" id="email" required aria-describedby="emailError">
+    </label>
+    <p id="emailError" class="error"></p>
+
+    <label>手機號碼：
+      <input type="text" id="phone" required maxlength="10" aria-describedby="phoneError">
+    </label>
+    <p id="phoneError" class="error"></p>
+
+    <label>密碼：
+      <input type="password" id="password" required aria-describedby="passwordError strengthText">
+    </label>
+    <div id="strengthBar"></div>
+    <p id="strengthText"></p>
+    <p id="passwordError" class="error"></p>
+
+    <label>確認密碼：
+      <input type="password" id="confirmPassword" required aria-describedby="confirmError">
+    </label>
+    <p id="confirmError" class="error"></p>
+
+    <fieldset id="hobbies">
+      <legend>興趣標籤（至少選一項）：</legend>
+      <label><input type="checkbox" name="hobby" value="音樂"> 音樂</label>
+      <label><input type="checkbox" name="hobby" value="運動"> 運動</label>
+      <label><input type="checkbox" name="hobby" value="閱讀"> 閱讀</label>
+      <p id="hobbyError" class="error"></p>
+    </fieldset>
+
+    <label>
+      <input type="checkbox" id="terms" required>
+      我已閱讀並同意服務條款
+    </label>
+    <p id="termsError" class="error"></p>
+
+    <button type="submit" id="submitBtn">註冊</button>
+    <button type="reset">重設</button>
+  </form>
+
+  <script src="signup_form.js"></script>
+</body>
+</html>

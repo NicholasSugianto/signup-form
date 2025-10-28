@@ -1,0 +1,36 @@
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  margin: 40px;
+  background: #f9f9f9;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 0.9em;
+  margin: 4px 0 0 0;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+}
+
+#strengthBar {
+  height: 6px;
+  background: transparent;
+  transition: background 0.3s;
+}
